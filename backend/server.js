@@ -95,6 +95,10 @@ app.get("/messages", async (req, res) => {
   }
 });
 
+app.get("/", (req,res)=>{
+    res.send("Backend is running 🚀");
+})
+
 const PORT = 8001;
 app.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
